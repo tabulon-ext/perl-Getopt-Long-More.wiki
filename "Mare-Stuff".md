@@ -10,10 +10,6 @@ Regular "issues", including those that are marked as **"more stuff"**, _could_ (
 
 <a href='fun_mare'/>
 
-### The word: "_mare_"
-
-So, what does "mare" mean? Where does it come from?
-
 #### _mare_ - Definition
   [shortened] passage from the [Merriam-Webster dictionnary](https://www.merriam-webster.com/dictionary/mare):
 
