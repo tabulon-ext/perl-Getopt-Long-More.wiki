@@ -8,11 +8,12 @@ Regular "issues", including those that are marked as **"more stuff"**, _could_ (
 
 ## FUN READ
 
+ [shortened] passage from the [Merriam-Webster dictionnary](https://www.merriam-webster.com/dictionary/mare):
+
 <a href='fun_mare'/>
 
 #### _mare_ - Definition
-  [shortened] passage from the [Merriam-Webster dictionnary](https://www.merriam-webster.com/dictionary/mare):
-
+ 
   1. : a female horse or other equine animal _especially_ **when fully mature** or of breeding age
   2. : any of several mostly flat **dark areas of considerable extent** on the surface of the **moon or Mars**.
 
